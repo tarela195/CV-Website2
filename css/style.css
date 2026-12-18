@@ -1,0 +1,31 @@
+body {
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+#main-title {
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: #222;
+}
+
+a {
+  color: #1d4ed8;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+}
